@@ -1,0 +1,39 @@
+{
+  "file": "rapl_2026-11-26_194228.csv",
+  "rows": 899,
+  "status": {
+    "Discharging": 899
+  },
+  "mean_w": {
+    "psys_w": 11.75,
+    "package-0_w": 4.96,
+    "core_w": 1.85,
+    "uncore_w": 0.71,
+    "gt_other_w": 2.4,
+    "dram_w": 1.35,
+    "rest_w": 5.43
+  },
+  "p95_w": {
+    "psys_w": 11.78,
+    "package-0_w": 6.93,
+    "core_w": 3.12,
+    "uncore_w": 1.5,
+    "gt_other_w": 2.71,
+    "dram_w": 1.52,
+    "rest_w": 6.14
+  },
+  "max_w": {
+    "psys_w": 11.82,
+    "package-0_w": 9.72,
+    "core_w": 5.18,
+    "uncore_w": 2.26,
+    "gt_other_w": 3.4,
+    "dram_w": 1.84,
+    "rest_w": 6.37
+  },
+  "psys_vs_package_slope": 0.008,
+  "psys_intercept_w": 11.71,
+  "psys_real": false,
+  "gauge_power_mean_w": 16.15,
+  "gauge_minus_pkg_dram_w": 9.84
+}

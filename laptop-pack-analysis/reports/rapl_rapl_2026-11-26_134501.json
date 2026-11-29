@@ -1,0 +1,37 @@
+{
+  "file": "rapl_2026-11-26_134501.csv",
+  "rows": 900,
+  "status": {
+    "Not charging": 900
+  },
+  "mean_w": {
+    "psys_w": 11.8,
+    "package-0_w": 7.23,
+    "core_w": 3.92,
+    "uncore_w": 0.89,
+    "gt_other_w": 2.43,
+    "dram_w": 1.35,
+    "rest_w": 3.21
+  },
+  "p95_w": {
+    "psys_w": 11.85,
+    "package-0_w": 12.45,
+    "core_w": 8.59,
+    "uncore_w": 1.11,
+    "gt_other_w": 2.79,
+    "dram_w": 1.61,
+    "rest_w": 5.47
+  },
+  "max_w": {
+    "psys_w": 12.01,
+    "package-0_w": 27.14,
+    "core_w": 22.72,
+    "uncore_w": 1.67,
+    "gt_other_w": 3.67,
+    "dram_w": 2.34,
+    "rest_w": 5.91
+  },
+  "psys_vs_package_slope": 0.01,
+  "psys_intercept_w": 11.72,
+  "psys_real": false
+}

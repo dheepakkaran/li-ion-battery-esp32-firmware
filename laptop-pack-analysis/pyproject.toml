@@ -1,0 +1,6 @@
+[project]
+name = "laptop-battery-investigation"
+version = "0.1.0"
+description = "Failure investigation and power/thermal characterization of a third-party laptop battery"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "matplotlib", "scipy"]

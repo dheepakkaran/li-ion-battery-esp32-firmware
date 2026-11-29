@@ -1,0 +1,366 @@
+{
+ "window": [
+  "2026-11-18 23:47:43-05:00",
+  "2026-11-25 22:19:29-05:00"
+ ],
+ "samples": 7077,
+ "battery": {
+  "design_wh": 50.0,
+  "full_wh": 41.24,
+  "health_pct": 82.5
+ },
+ "boots_total": 16,
+ "boots_abrupt": 12,
+ "crashes": [
+  {
+   "end": "2026-10-30 20:46:53.569109917-04:00",
+   "in_upower_window": false
+  },
+  {
+   "end": "2026-10-31 13:01:04.903213978-04:00",
+   "in_upower_window": false
+  },
+  {
+   "end": "2026-11-01 01:22:41.073353052-05:00",
+   "in_upower_window": false
+  },
+  {
+   "end": "2026-11-06 10:50:07.015311956-05:00",
+   "in_upower_window": false
+  },
+  {
+   "end": "2026-11-10 09:20:40.269417048-05:00",
+   "in_upower_window": false
+  },
+  {
+   "end": "2026-11-12 18:15:27.706424952-05:00",
+   "in_upower_window": false
+  },
+  {
+   "end": "2026-11-13 10:50:43.720773935-05:00",
+   "in_upower_window": false
+  },
+  {
+   "end": "2026-11-14 12:22:44.842808008-05:00",
+   "in_upower_window": false
+  },
+  {
+   "end": "2026-11-17 11:40:26.372709036-05:00",
+   "in_upower_window": false
+  },
+  {
+   "end": "2026-11-21 17:00:04.479665041-05:00",
+   "in_upower_window": true,
+   "state": "discharging",
+   "shown_pct": 6.0,
+   "pack_v": 14.01,
+   "v_per_cell": 3.502,
+   "power_w": 5.39,
+   "max_power_last_30min_w": 21.58
+  },
+  {
+   "end": "2026-11-23 11:21:22.750397921-05:00",
+   "in_upower_window": true,
+   "state": "discharging",
+   "shown_pct": 5.0,
+   "pack_v": 13.928,
+   "v_per_cell": 3.482,
+   "power_w": 5.47,
+   "max_power_last_30min_w": 7.56
+  },
+  {
+   "end": "2026-11-24 18:28:16.252820015-05:00",
+   "in_upower_window": true,
+   "state": "discharging",
+   "shown_pct": 5.0,
+   "pack_v": 13.865,
+   "v_per_cell": 3.466,
+   "power_w": 7.61,
+   "max_power_last_30min_w": 24.57
+  }
+ ],
+ "sudden_drops": [
+  {
+   "time": "2026-11-24 18:26:16-05:00",
+   "from": 10.0,
+   "to": 6.0,
+   "seconds": 163
+  }
+ ],
+ "discharge_energy_check": [
+  {
+   "start": "2026-11-19 13:34:06-05:00",
+   "pct_from": 84.0,
+   "pct_to": 22.0,
+   "hours": 1.59,
+   "mean_w": 15.12,
+   "energy_measured_wh": 24.11,
+   "energy_gauge_wh": 25.57,
+   "ratio": 0.943
+  },
+  {
+   "start": "2026-11-20 01:53:15-05:00",
+   "pct_from": 99.0,
+   "pct_to": 88.0,
+   "hours": 0.68,
+   "mean_w": 7.55,
+   "energy_measured_wh": 5.17,
+   "energy_gauge_wh": 4.54,
+   "ratio": 1.14
+  },
+  {
+   "start": "2026-11-20 06:31:22-05:00",
+   "pct_from": 84.0,
+   "pct_to": 54.0,
+   "hours": 0.99,
+   "mean_w": 12.24,
+   "energy_measured_wh": 12.31,
+   "energy_gauge_wh": 12.37,
+   "ratio": 0.995
+  },
+  {
+   "start": "2026-11-20 07:43:15-05:00",
+   "pct_from": 54.0,
+   "pct_to": 40.0,
+   "hours": 0.47,
+   "mean_w": 11.19,
+   "energy_measured_wh": 5.45,
+   "energy_gauge_wh": 5.77,
+   "ratio": 0.944
+  },
+  {
+   "start": "2026-11-20 10:59:38-05:00",
+   "pct_from": 37.0,
+   "pct_to": 13.0,
+   "hours": 0.53,
+   "mean_w": 15.99,
+   "energy_measured_wh": 8.72,
+   "energy_gauge_wh": 9.9,
+   "ratio": 0.881
+  },
+  {
+   "start": "2026-11-20 15:27:43-05:00",
+   "pct_from": 99.0,
+   "pct_to": 26.0,
+   "hours": 1.71,
+   "mean_w": 16.96,
+   "energy_measured_wh": 29.19,
+   "energy_gauge_wh": 30.11,
+   "ratio": 0.97
+  },
+  {
+   "start": "2026-11-20 23:17:40-05:00",
+   "pct_from": 93.0,
+   "pct_to": 64.0,
+   "hours": 0.95,
+   "mean_w": 12.5,
+   "energy_measured_wh": 12.09,
+   "energy_gauge_wh": 11.96,
+   "ratio": 1.011
+  },
+  {
+   "start": "2026-11-21 10:05:25-05:00",
+   "pct_from": 56.0,
+   "pct_to": 35.0,
+   "hours": 0.9,
+   "mean_w": 8.98,
+   "energy_measured_wh": 8.26,
+   "energy_gauge_wh": 8.66,
+   "ratio": 0.954
+  },
+  {
+   "start": "2026-11-21 16:16:44-05:00",
+   "pct_from": 21.0,
+   "pct_to": 5.0,
+   "hours": 0.72,
+   "mean_w": 8.4,
+   "energy_measured_wh": 6.32,
+   "energy_gauge_wh": 6.6,
+   "ratio": 0.957
+  },
+  {
+   "start": "2026-11-21 19:01:12-05:00",
+   "pct_from": 82.0,
+   "pct_to": 65.0,
+   "hours": 0.77,
+   "mean_w": 9.39,
+   "energy_measured_wh": 7.44,
+   "energy_gauge_wh": 7.01,
+   "ratio": 1.061
+  },
+  {
+   "start": "2026-11-21 22:53:19-05:00",
+   "pct_from": 48.0,
+   "pct_to": 22.0,
+   "hours": 1.22,
+   "mean_w": 8.56,
+   "energy_measured_wh": 10.4,
+   "energy_gauge_wh": 10.72,
+   "ratio": 0.97
+  },
+  {
+   "start": "2026-11-22 19:24:01-05:00",
+   "pct_from": 45.0,
+   "pct_to": 20.0,
+   "hours": 1.21,
+   "mean_w": 7.9,
+   "energy_measured_wh": 9.74,
+   "energy_gauge_wh": 10.31,
+   "ratio": 0.944
+  },
+  {
+   "start": "2026-11-23 06:13:25-05:00",
+   "pct_from": 89.0,
+   "pct_to": 5.0,
+   "hours": 5.14,
+   "mean_w": 6.68,
+   "energy_measured_wh": 34.54,
+   "energy_gauge_wh": 34.64,
+   "ratio": 0.997
+  },
+  {
+   "start": "2026-11-23 14:18:11-05:00",
+   "pct_from": 80.0,
+   "pct_to": 36.0,
+   "hours": 1.66,
+   "mean_w": 11.08,
+   "energy_measured_wh": 18.41,
+   "energy_gauge_wh": 18.15,
+   "ratio": 1.014
+  },
+  {
+   "start": "2026-11-23 18:04:14-05:00",
+   "pct_from": 85.0,
+   "pct_to": 75.0,
+   "hours": 0.69,
+   "mean_w": 6.52,
+   "energy_measured_wh": 4.52,
+   "energy_gauge_wh": 4.12,
+   "ratio": 1.095
+  },
+  {
+   "start": "2026-11-23 18:53:55-05:00",
+   "pct_from": 75.0,
+   "pct_to": 56.0,
+   "hours": 1.13,
+   "mean_w": 7.25,
+   "energy_measured_wh": 8.13,
+   "energy_gauge_wh": 7.84,
+   "ratio": 1.037
+  },
+  {
+   "start": "2026-11-23 20:45:26-05:00",
+   "pct_from": 55.0,
+   "pct_to": 13.0,
+   "hours": 1.9,
+   "mean_w": 8.85,
+   "energy_measured_wh": 16.91,
+   "energy_gauge_wh": 17.32,
+   "ratio": 0.977
+  },
+  {
+   "start": "2026-11-24 09:50:37-05:00",
+   "pct_from": 100.0,
+   "pct_to": 48.0,
+   "hours": 2.83,
+   "mean_w": 7.67,
+   "energy_measured_wh": 21.96,
+   "energy_gauge_wh": 21.44,
+   "ratio": 1.024
+  },
+  {
+   "start": "2026-11-24 15:26:11-05:00",
+   "pct_from": 35.0,
+   "pct_to": 14.0,
+   "hours": 1.08,
+   "mean_w": 7.4,
+   "energy_measured_wh": 8.13,
+   "energy_gauge_wh": 8.66,
+   "ratio": 0.938
+  },
+  {
+   "start": "2026-11-25 10:01:40-05:00",
+   "pct_from": 90.0,
+   "pct_to": 49.0,
+   "hours": 1.59,
+   "mean_w": 10.95,
+   "energy_measured_wh": 17.32,
+   "energy_gauge_wh": 16.91,
+   "ratio": 1.024
+  },
+  {
+   "start": "2026-11-25 12:31:52-05:00",
+   "pct_from": 48.0,
+   "pct_to": 16.0,
+   "hours": 1.08,
+   "mean_w": 11.25,
+   "energy_measured_wh": 12.32,
+   "energy_gauge_wh": 13.2,
+   "ratio": 0.934
+  },
+  {
+   "start": "2026-11-25 21:32:17-05:00",
+   "pct_from": 98.0,
+   "pct_to": 77.0,
+   "hours": 0.79,
+   "mean_w": 11.27,
+   "energy_measured_wh": 9.18,
+   "energy_gauge_wh": 8.66,
+   "ratio": 1.06
+  }
+ ],
+ "charge_stages": [
+  {
+   "start": "2026-11-19 15:09:43-05:00",
+   "pct_from": 22.0,
+   "peak_w": 27.71,
+   "cc_mean_w": 25.49,
+   "cv_start_pct": 86.0,
+   "cv_start_v_per_cell": 4.381,
+   "minutes_cc": 64.6,
+   "minutes_cv_to_end": 41.0
+  },
+  {
+   "start": "2026-11-20 11:31:56-05:00",
+   "pct_from": 13.0,
+   "peak_w": 27.52,
+   "cc_mean_w": 25.44,
+   "cv_start_pct": 86.0,
+   "cv_start_v_per_cell": 4.381,
+   "minutes_cc": 73.6,
+   "minutes_cv_to_end": 45.0
+  },
+  {
+   "start": "2026-11-20 17:31:09-05:00",
+   "pct_from": 27.0,
+   "peak_w": 27.0,
+   "cc_mean_w": 25.47,
+   "cv_start_pct": 85.0,
+   "cv_start_v_per_cell": 4.381,
+   "minutes_cc": 59.9,
+   "minutes_cv_to_end": 41.0
+  },
+  {
+   "start": "2026-11-22 23:33:37-05:00",
+   "pct_from": 80.0,
+   "peak_w": 23.41,
+   "cc_mean_w": null,
+   "cv_start_pct": 81.0,
+   "cv_start_v_per_cell": 4.378,
+   "minutes_cc": 1.5,
+   "minutes_cv_to_end": 43.5
+  },
+  {
+   "start": "2026-11-25 19:57:46-05:00",
+   "pct_from": 18.0,
+   "peak_w": 27.66,
+   "cc_mean_w": 25.84,
+   "cv_start_pct": 86.0,
+   "cv_start_v_per_cell": 4.381,
+   "minutes_cc": 70.1,
+   "minutes_cv_to_end": 24.0
+  }
+ ],
+ "max_power_w": 30.72,
+ "charging_max_v_per_cell": 4.403
+}

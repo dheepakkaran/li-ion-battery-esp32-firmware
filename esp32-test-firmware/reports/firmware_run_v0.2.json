@@ -1,0 +1,247 @@
+[
+ {
+  "test": "chip",
+  "model": "ESP32-S3",
+  "cores": 2,
+  "revision": 2,
+  "flash_mb": 8,
+  "psram_mb": 8,
+  "idf": "v5.4.1"
+ },
+ {
+  "test": "twai",
+  "pass": true,
+  "bitrate": 500000,
+  "frames": 200,
+  "ok": 200,
+  "bad": 0,
+  "us_per_frame": 242.9,
+  "tx_err": 0,
+  "rx_err": 0,
+  "bus_err": 0
+ },
+ {
+  "test": "camera_i2c",
+  "pass": true,
+  "addresses": [
+   "0x3c"
+  ],
+  "model": "OV3660",
+  "pid": "0x3660"
+ },
+ {
+  "test": "sd",
+  "pass": true,
+  "card": "asdfg",
+  "size_mb": 960,
+  "bus_khz": 20000,
+  "write_kbs": 1480,
+  "read_kbs": 1009,
+  "verify_errors": 0
+ },
+ {
+  "test": "rt_loop_cp",
+  "rate_hz": 1000,
+  "samples": 9799,
+  "p_set_w": 20.0,
+  "period_mean_us": 1000.0,
+  "period_sd_us": 0.0,
+  "period_min_us": 1000,
+  "period_max_us": 1000,
+  "exec_mean_us": 22.0,
+  "exec_max_us": 22,
+  "p_rms_err_mw": 5.0,
+  "v_end": 15.051
+ },
+ {
+  "test": "hppc_pulse",
+  "step": 0,
+  "soc_nom": 1.0,
+  "v_rest": 17.52,
+  "r_100ms_mohm": 210.3,
+  "r_100ms_true_mohm": 209.6,
+  "r_10s_mohm": 312.3,
+  "r_10s_true_mohm": 305.7,
+  "err_100ms_pct": 0.31,
+  "err_10s_pct": 2.16,
+  "cell_v": [
+   4.324,
+   4.336,
+   4.316,
+   4.334
+  ]
+ },
+ {
+  "test": "hppc_pulse",
+  "step": 1,
+  "soc_nom": 0.895,
+  "v_rest": 16.949,
+  "r_100ms_mohm": 209.3,
+  "r_100ms_true_mohm": 209.6,
+  "r_10s_mohm": 309.5,
+  "r_10s_true_mohm": 305.7,
+  "err_100ms_pct": -0.14,
+  "err_10s_pct": 1.24,
+  "cell_v": [
+   4.186,
+   4.199,
+   4.162,
+   4.197
+  ]
+ },
+ {
+  "test": "hppc_pulse",
+  "step": 2,
+  "soc_nom": 0.79,
+  "v_rest": 16.373,
+  "r_100ms_mohm": 210.7,
+  "r_100ms_true_mohm": 209.6,
+  "r_10s_mohm": 309.6,
+  "r_10s_true_mohm": 305.7,
+  "err_100ms_pct": 0.5,
+  "err_10s_pct": 1.27,
+  "cell_v": [
+   4.047,
+   4.06,
+   4.003,
+   4.058
+  ]
+ },
+ {
+  "test": "hppc_pulse",
+  "step": 3,
+  "soc_nom": 0.685,
+  "v_rest": 15.789,
+  "r_100ms_mohm": 209.5,
+  "r_100ms_true_mohm": 209.6,
+  "r_10s_mohm": 309.1,
+  "r_10s_true_mohm": 305.7,
+  "err_100ms_pct": -0.05,
+  "err_10s_pct": 1.1,
+  "cell_v": [
+   3.906,
+   3.918,
+   3.844,
+   3.916
+  ]
+ },
+ {
+  "test": "hppc_pulse",
+  "step": 4,
+  "soc_nom": 0.58,
+  "v_rest": 15.332,
+  "r_100ms_mohm": 211.0,
+  "r_100ms_true_mohm": 209.6,
+  "r_10s_mohm": 305.6,
+  "r_10s_true_mohm": 305.7,
+  "err_100ms_pct": 0.67,
+  "err_10s_pct": -0.05,
+  "cell_v": [
+   3.79,
+   3.803,
+   3.738,
+   3.801
+  ]
+ },
+ {
+  "test": "hppc_pulse",
+  "step": 5,
+  "soc_nom": 0.476,
+  "v_rest": 14.999,
+  "r_100ms_mohm": 208.6,
+  "r_100ms_true_mohm": 209.6,
+  "r_10s_mohm": 306.3,
+  "r_10s_true_mohm": 305.7,
+  "err_100ms_pct": -0.49,
+  "err_10s_pct": 0.18,
+  "cell_v": [
+   3.707,
+   3.719,
+   3.656,
+   3.717
+  ]
+ },
+ {
+  "test": "hppc_pulse",
+  "step": 6,
+  "soc_nom": 0.374,
+  "v_rest": 14.747,
+  "r_100ms_mohm": 214.3,
+  "r_100ms_true_mohm": 213.6,
+  "r_10s_mohm": 312.0,
+  "r_10s_true_mohm": 311.1,
+  "err_100ms_pct": 0.32,
+  "err_10s_pct": 0.29,
+  "cell_v": [
+   3.639,
+   3.652,
+   3.606,
+   3.649
+  ]
+ },
+ {
+  "test": "hppc_pulse",
+  "step": 7,
+  "soc_nom": 0.272,
+  "v_rest": 14.637,
+  "r_100ms_mohm": 236.6,
+  "r_100ms_true_mohm": 235.7,
+  "r_10s_mohm": 341.2,
+  "r_10s_true_mohm": 340.6,
+  "err_100ms_pct": 0.37,
+  "err_10s_pct": 0.16,
+  "cell_v": [
+   3.609,
+   3.623,
+   3.569,
+   3.621
+  ]
+ },
+ {
+  "test": "hppc_pulse",
+  "step": 8,
+  "soc_nom": 0.171,
+  "v_rest": 14.344,
+  "r_100ms_mohm": 261.7,
+  "r_100ms_true_mohm": 262.0,
+  "r_10s_mohm": 379.4,
+  "r_10s_true_mohm": 375.4,
+  "err_100ms_pct": -0.12,
+  "err_10s_pct": 1.07,
+  "cell_v": [
+   3.562,
+   3.577,
+   3.391,
+   3.574
+  ]
+ },
+ {
+  "test": "hppc_step",
+  "step": 8,
+  "stopped": "pack protection",
+  "cell": 3,
+  "t_s": 10128
+ },
+ {
+  "test": "hppc_summary",
+  "pulses": 9,
+  "sim_s": 10128,
+  "wall_s": 24.06,
+  "speedup": 421,
+  "max_err_100ms_pct": 0.67,
+  "max_err_10s_pct": 2.16,
+  "stopped_by_cell": 3,
+  "soc_at_stop": [
+   0.123,
+   0.123,
+   0.01,
+   0.123
+  ],
+  "logged_to_sd": true
+ },
+ {
+  "test": "done",
+  "selftests_passed": 3,
+  "of": 3
+ }
+]

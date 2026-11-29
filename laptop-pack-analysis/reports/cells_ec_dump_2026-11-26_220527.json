@@ -1,0 +1,133 @@
+{
+  "file": "ec_dump_2026-11-26_220527.csv",
+  "rows": 875,
+  "sum_vs_pack_mean_err_mv": 3.2,
+  "by_pct": [
+    {
+      "pct": 23,
+      "cell 1": 3605,
+      "cell 2": 3631,
+      "cell 3": 3491,
+      "cell 4": 3630,
+      "gap_mv": 148,
+      "current_ma": -1096,
+      "power_w": 15
+    },
+    {
+      "pct": 22,
+      "cell 1": 3602,
+      "cell 2": 3637,
+      "cell 3": 3479,
+      "cell 4": 3629,
+      "gap_mv": 156,
+      "current_ma": -1074,
+      "power_w": 16
+    },
+    {
+      "pct": 21,
+      "cell 1": 3595,
+      "cell 2": 3630,
+      "cell 3": 3465,
+      "cell 4": 3626,
+      "gap_mv": 168,
+      "current_ma": -1069,
+      "power_w": 16
+    },
+    {
+      "pct": 20,
+      "cell 1": 3581,
+      "cell 2": 3617,
+      "cell 3": 3449,
+      "cell 4": 3616,
+      "gap_mv": 170,
+      "current_ma": -1128,
+      "power_w": 16
+    },
+    {
+      "pct": 19,
+      "cell 1": 3594,
+      "cell 2": 3634,
+      "cell 3": 3459,
+      "cell 4": 3628,
+      "gap_mv": 175,
+      "current_ma": -938,
+      "power_w": 15
+    },
+    {
+      "pct": 18,
+      "cell 1": 3577,
+      "cell 2": 3618,
+      "cell 3": 3430,
+      "cell 4": 3619,
+      "gap_mv": 191,
+      "current_ma": -1073,
+      "power_w": 14
+    },
+    {
+      "pct": 17,
+      "cell 1": 3572,
+      "cell 2": 3618,
+      "cell 3": 3402,
+      "cell 4": 3610,
+      "gap_mv": 214,
+      "current_ma": -1107,
+      "power_w": 15
+    },
+    {
+      "pct": 16,
+      "cell 1": 3562,
+      "cell 2": 3614,
+      "cell 3": 3373,
+      "cell 4": 3609,
+      "gap_mv": 237,
+      "current_ma": -1078,
+      "power_w": 15
+    },
+    {
+      "pct": 15,
+      "cell 1": 3554,
+      "cell 2": 3603,
+      "cell 3": 3336,
+      "cell 4": 3599,
+      "gap_mv": 262,
+      "current_ma": -1128,
+      "power_w": 16
+    },
+    {
+      "pct": 14,
+      "cell 1": 3553,
+      "cell 2": 3604,
+      "cell 3": 3298,
+      "cell 4": 3596,
+      "gap_mv": 302,
+      "current_ma": -1096,
+      "power_w": 16
+    },
+    {
+      "pct": 13,
+      "cell 1": 3541,
+      "cell 2": 3596,
+      "cell 3": 3250,
+      "cell 4": 3590,
+      "gap_mv": 352,
+      "current_ma": -1103,
+      "power_w": 16
+    },
+    {
+      "pct": 12,
+      "cell 1": 3523,
+      "cell 2": 3576,
+      "cell 3": 3199,
+      "cell 4": 3579,
+      "gap_mv": 380,
+      "current_ma": -1449,
+      "power_w": 16
+    }
+  ],
+  "min_cell3_mv": 3199,
+  "others_at_min_cell3_mv": [
+    3523,
+    3576,
+    3579
+  ]
+}

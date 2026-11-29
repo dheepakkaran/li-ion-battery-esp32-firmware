@@ -1,0 +1,85 @@
+{
+  "uncompensated": {
+    "crossover_khz": 2336.8,
+    "phase_margin_deg": -78.7,
+    "overshoot_pct": 216.2,
+    "rise_10_90_us": 0.5,
+    "settle_2pct_us": 1900.0,
+    "final_a": 0.9455,
+    "ripple_pp_ma": 9460.33
+  },
+  "compensated": {
+    "crossover_khz": 32.6,
+    "phase_margin_deg": 87.8,
+    "overshoot_pct": -0.0,
+    "rise_10_90_us": 7.84,
+    "settle_2pct_us": 15.4,
+    "final_a": 2.4996,
+    "ripple_pp_ma": 0.0
+  },
+  "cf_sweep": {
+    "2.2n": {
+      "crossover_khz": 3.3,
+      "phase_margin_deg": 89.8,
+      "overshoot_pct": -0.0,
+      "rise_10_90_us": 82.8,
+      "settle_2pct_us": 153.3,
+      "final_a": 2.4996,
+      "ripple_pp_ma": 0.0
+    },
+    "1n": {
+      "crossover_khz": 7.2,
+      "phase_margin_deg": 89.5,
+      "overshoot_pct": -0.0,
+      "rise_10_90_us": 37.34,
+      "settle_2pct_us": 69.8,
+      "final_a": 2.4996,
+      "ripple_pp_ma": 0.0
+    },
+    "470p": {
+      "crossover_khz": 15.3,
+      "phase_margin_deg": 89.0,
+      "overshoot_pct": -0.0,
+      "rise_10_90_us": 17.2,
+      "settle_2pct_us": 32.9,
+      "final_a": 2.4996,
+      "ripple_pp_ma": 0.0
+    },
+    "220p": {
+      "crossover_khz": 32.6,
+      "phase_margin_deg": 87.8,
+      "overshoot_pct": -0.0,
+      "rise_10_90_us": 7.84,
+      "settle_2pct_us": 15.4,
+      "final_a": 2.4996,
+      "ripple_pp_ma": 0.0
+    },
+    "100p": {
+      "crossover_khz": 72.2,
+      "phase_margin_deg": 84.7,
+      "overshoot_pct": 2.6,
+      "rise_10_90_us": 2.18,
+      "settle_2pct_us": 8.3,
+      "final_a": 2.4996,
+      "ripple_pp_ma": 0.0
+    },
+    "47p": {
+      "crossover_khz": 153.9,
+      "phase_margin_deg": 73.9,
+      "overshoot_pct": 18.1,
+      "rise_10_90_us": 1.52,
+      "settle_2pct_us": 7.9,
+      "final_a": 2.4996,
+      "ripple_pp_ma": 0.0
+    },
+    "22p": {
+      "crossover_khz": 277.6,
+      "phase_margin_deg": 61.5,
+      "overshoot_pct": 23.0,
+      "rise_10_90_us": 1.18,
+      "settle_2pct_us": 7.6,
+      "final_a": 2.4996,
+      "ripple_pp_ma": 0.0
+    }
+  }
+}
